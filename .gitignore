@@ -1,0 +1,73 @@
+# PHP Component-Based Project .gitignore
+
+# Configuration files with sensitive data
+config/local.php
+config/production.php
+.env
+.env.local
+.env.production
+
+# Firebase service account keys
+firebase-service-account.json
+firebase-adminsdk-*.json
+
+# Uploads and user-generated content
+uploads/
+cache/
+temp/
+
+# Logs
+logs/
+*.log
+error.log
+access.log
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node.js (if using build tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Build and distribution files
+dist/
+build/
+*.min.css
+*.min.js
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Temporary files
+*.tmp
+*.temp
+
+# Composer (if using PHP dependencies)
+vendor/
+composer.lock
+
+# Database files
+*.sqlite
+*.db
+
+# Cache files
+*.cache
